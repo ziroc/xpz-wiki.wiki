@@ -9,7 +9,9 @@ TODO:
 Useful heroku commands:
 
 * deploy
-heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
+
+    heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
 
 * check the logs:
-heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
+
+    heroku logs -a xpz-wiki -n 200 -t
