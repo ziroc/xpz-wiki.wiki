@@ -6,12 +6,13 @@ TODO:
 * Add possibility to upload save file, load more data from it.
 * get research from all bases
 
-Useful heroku commands:
+### Useful heroku commands:
 
-* deploy
-
+* deploy  
     heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
-
-* check the logs:
-
+* check the logs:  
     heroku logs -a xpz-wiki -n 200 -t
+* if the deploy fails, try:  
+    heroku buildpacks:clear
+* to login in the deployed app:  
+    heroku run bash -a xpz-wiki
