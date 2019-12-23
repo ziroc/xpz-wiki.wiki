@@ -5,3 +5,11 @@ TODO:
 * Add building info
 * Add possibility to upload save file, load more data from it.
 * get research from all bases
+
+Useful heroku commands:
+
+* deploy
+heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
+
+* check the logs:
+heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml
