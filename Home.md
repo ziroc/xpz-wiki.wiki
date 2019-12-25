@@ -5,6 +5,8 @@ TODO:
 * Add building info
 * Add possibility to upload save file, load more data from it.
 * get research from all bases
+* Add armor effectiveness
+* Add table/s with researched weapons for comparison
 
 ### Useful heroku commands:
 
