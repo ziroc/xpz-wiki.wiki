@@ -3,14 +3,11 @@ Welcome to the xpz-wiki wiki!
 TODO:
 * Add _damageAlter_ (see riot grenade)
 * Add building info
-* Add possibility to upload save file, load more data from it.
-* get research from all bases
-* Add armor effectiveness
-* Add table/s with researched weapons for comparison
+* get research from all bases in a nice table, maybe show all done research in a hidden div
 
 ### Useful heroku commands:
 
-* deploy  
+* deploy  (after installing the heroku java plugin)
 ```heroku deploy:jar xpz-wiki-0.0.1-SNAPSHOT.jar --app xpz-wiki -i Piratez.rul;en-US.yml```
 * check the logs:  
 ```heroku logs -a xpz-wiki -n 200 -t```
