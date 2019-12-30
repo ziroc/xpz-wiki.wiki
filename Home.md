@@ -1,6 +1,6 @@
 Welcome to the xpz-wiki wiki!
 
-TODO:
+### TODO:
 * Add _damageAlter_ (see riot grenade)
 * Add building info
 * get research from all bases in a nice table, maybe show all done research in a hidden div
